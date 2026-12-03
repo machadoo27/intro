@@ -1,6 +1,6 @@
 # 👋 Olá! Bem-vindo ao meu GitHub
 
-Sou aluno do ensino profissional, atualmente no **10.º ano** do curso  
+Sou aluno do ensino profissional, atualmente no **11.º ano** do curso  
 **Técnico de Gestão e Programação de Sistemas Informáticos (GPSI)**.  
 Tenho interesse em programação, tecnologia, hardware e áreas criativas como edição de vídeo e modelação 3D.
 
